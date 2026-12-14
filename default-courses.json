@@ -1,0 +1,7121 @@
+{
+  "courses": [
+    {
+      "course_code": "ART 1000",
+      "course_name": "世界美术史",
+      "course_department": "艺术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "陈亮",
+            "罗逍然",
+            "高明",
+            "吴戈"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-222"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-222"
+        }
+      ]
+    },
+    {
+      "course_code": "ART 1002",
+      "course_name": "西方音乐人文阐释",
+      "course_department": "艺术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "李鹏程",
+            "瞿枫"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云栖校区1号楼513"
+              ]
+            }
+          ],
+          "classroom": "云栖校区1号楼513"
+        }
+      ]
+    },
+    {
+      "course_code": "ART 1007",
+      "course_name": "中国书法篆刻艺术",
+      "course_department": "艺术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "LAI,GUOLONG"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-335"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-335"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 2000",
+      "course_name": "生物化学 Ⅰ",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨丹",
+            "党波波"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 2001",
+      "course_name": "生物化学 Ⅱ",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "WOLF DIETER,XUELIAN LUO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 2003",
+      "course_name": "生物学导论",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "魏磊",
+            "金鑫"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-205"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 2005",
+      "course_name": "应用分子生物学实验",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-322"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-322"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-325"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-325"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-322"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-322"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-322"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-322"
+        },
+        {
+          "class_id": "0005",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-325"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-325"
+        },
+        {
+          "class_id": "0006",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-322"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-322"
+        },
+        {
+          "class_id": "0007",
+          "teachers": [
+            "毛艳博",
+            "尤佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-325"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-325"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 2006",
+      "course_name": "动植物科学导论",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "李小波",
+            "尹璐萍"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3000",
+      "course_name": "细胞生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "管坤良",
+            "付向东"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3001",
+      "course_name": "微生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "陶亮",
+            "曹蓬勃"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3002",
+      "course_name": "生物统计学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨剑",
+            "窦岩梅"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-309"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-309"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3003",
+      "course_name": "遗传学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "马仙珏",
+            "唐鸿云"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3008",
+      "course_name": "生理学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "马秋富"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3010",
+      "course_name": "神经生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "李波"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-102"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-102"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3013",
+      "course_name": "免疫学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "徐和平"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-104"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-104"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3019",
+      "course_name": "合成生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "解明岐"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-104"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-104"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3023",
+      "course_name": "交叉学科前沿专题（生物科学）",
+      "course_department": "生物学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨剑"
+          ],
+          "time_periods": [],
+          "classroom": "时间地点待定"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3028",
+      "course_name": "现代生物学综合实验",
+      "course_department": "生物学",
+      "credits": "7",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "毛艳博",
+            "郑甲",
+            "胡奇",
+            "张垲",
+            "XUELIAN LUO",
+            "刘立中"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-102"
+              ]
+            },
+            {
+              "start_date": "2027/03/06",
+              "end_date": "2027/06/19",
+              "weekday": "星期六",
+              "start_time": "08:00",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "学生在各自实验室开展研究 Students conduct research independently in their respective laboratories"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-102 / 学生在各自实验室开展研究 Students conduct research independently in their respective laboratories"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "毛艳博",
+            "郑甲",
+            "胡奇",
+            "张垲",
+            "XUELIAN LUO",
+            "刘立中"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-104"
+              ]
+            },
+            {
+              "start_date": "2027/03/06",
+              "end_date": "2027/06/19",
+              "weekday": "星期六",
+              "start_time": "08:00",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "学生在各自实验室开展研究 Students conduct research independently in their respective laboratories"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-104 / 学生在各自实验室开展研究 Students conduct research independently in their respective laboratories"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3031",
+      "course_name": "胚胎学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "裴端卿"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-104"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-104"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3032",
+      "course_name": "行为神经科学导论",
+      "course_department": "生物学",
+      "credits": "1.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "边文杰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/04/20",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-202"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-202"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3033",
+      "course_name": "进化生物学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "郑甲"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-219"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-219"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3034",
+      "course_name": "分子生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "俞晓春",
+            "万奕含"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3035",
+      "course_name": "生物技术与工程",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "朱听"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-108"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-108"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3036",
+      "course_name": "蛋白质设计与工程",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "卢培龙"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-204"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3038",
+      "course_name": "疫苗学",
+      "course_department": "生物学",
+      "credits": "1.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "李大鹏"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/04/22",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-108"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-108"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3042",
+      "course_name": "癌症生物学",
+      "course_department": "生物学",
+      "credits": "1.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "谢琦"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/04/19",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-204"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 3043",
+      "course_name": "神经生物学技术",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "KIRYL DZMITRYEVICH PIATKEVICH"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-113"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-113"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4810",
+      "course_name": "代谢生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "吴连锋"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-316",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-316 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4811",
+      "course_name": "人工智能与药物发现",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "黄晶"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-216",
+                "云栖校区2号楼411"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-216 / 云栖校区2号楼411"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4812",
+      "course_name": "流行病学导论",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "郑钜圣"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-320",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-320 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4813",
+      "course_name": "应用生物信息学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张延晓"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/07",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~15(单)周",
+              "rooms": [
+                "云谷校区E10-316",
+                "云栖校区1号楼413"
+              ]
+            },
+            {
+              "start_date": "2027/03/08",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "2~16(双)周",
+              "rooms": [
+                "云谷校区E10-316"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-316 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4814",
+      "course_name": "衰老生物学",
+      "course_department": "生物学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张延晓"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/04/21",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E10-215",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-215 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4815",
+      "course_name": "蛋白质组学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "郭天南"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-215",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-215 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4818",
+      "course_name": "干细胞与再生生物学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张兵"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-320",
+                "云栖校区1号楼513"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-320 / 云栖校区1号楼513"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4819",
+      "course_name": "RNA 生物学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "申恩志"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-104",
+                "云栖校区2号楼411"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-104 / 云栖校区2号楼411"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4820",
+      "course_name": "生物物理学",
+      "course_department": "生物学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "柴继杰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-216",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-216 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4822",
+      "course_name": "线粒体生理学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "蒋敏"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-320",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-320 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4826",
+      "course_name": "蛋白质化学",
+      "course_department": "生物学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "党波波"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-216",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-216 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "BIO 4829",
+      "course_name": "文献阅读与深度解析",
+      "course_department": "生物学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "金鑫"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/04/22",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E10-216",
+                "云栖校区1号楼413"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-216 / 云栖校区1号楼413"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 1002",
+      "course_name": "大学化学实验 Ⅱ",
+      "course_department": "化学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "HADJICHARALAMBOUS,CHRYSTALLENI"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-426"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-426"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "HADJICHARALAMBOUS,CHRYSTALLENI"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-427"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-427"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 1003",
+      "course_name": "化学原理 Ⅱ",
+      "course_department": "化学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "高毅勤",
+            "江小佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            },
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-105"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 1004",
+      "course_name": "基础有机化学",
+      "course_department": "化学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0002",
+          "teachers": [
+            "蒋茹"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-112"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-112"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-112"
+        },
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Tan Karen"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-111"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-111"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-111"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 1006",
+      "course_name": "化学概论",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "HADJICHARALAMBOUS,CHRYSTALLENI"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 2002",
+      "course_name": "有机化学 Ⅱ",
+      "course_department": "化学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "洪本科"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 2003",
+      "course_name": "有机化学实验 Ⅱ",
+      "course_department": "化学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Tan Karen"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-431"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-431"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "Tan Karen"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-432"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-432"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 3001",
+      "course_name": "物理化学与仪器分析化学实验",
+      "course_department": "化学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "江小佳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-422"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-422"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 3002",
+      "course_name": "物理化学 Ⅱ",
+      "course_department": "化学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨汶醒"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-208"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-208"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-208"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 3003",
+      "course_name": "无机化学",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "段乐乐"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-208"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-208"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 3005",
+      "course_name": "合成化学实验",
+      "course_department": "化学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Tan Karen"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "16:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-437"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-437"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 3021",
+      "course_name": "交叉学科前沿专题（化学）",
+      "course_department": "化学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "邓力"
+          ],
+          "time_periods": [],
+          "classroom": "时间地点待定"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 4800",
+      "course_name": "有机合成反应和策略",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "胡鹏飞"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-312"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-312"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 4801",
+      "course_name": "分子光谱学与群论基础",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "项博"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-405"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-405"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 4802",
+      "course_name": "无机化学表征方法",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "孙磊"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "大仪平台",
+                "云谷校区E10-405"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "10:40",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "大仪平台",
+                "云谷校区E10-405"
+              ]
+            }
+          ],
+          "classroom": "大仪平台 / 云谷校区E10-405"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 4803",
+      "course_name": "化学反应动力学",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "顾冰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-312"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-312"
+        }
+      ]
+    },
+    {
+      "course_code": "CHEM 4812",
+      "course_name": "酶催化与生物合成",
+      "course_department": "化学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张骊駻"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-405"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-405"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 1001",
+      "course_name": "计算机和程序设计基础B",
+      "course_department": "计算机科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王潇鸿"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-507"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "#1H6-301 云谷校区H6-303"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "#2H6-303 云谷校区H6-303",
+                "#3H6-305 云谷校区H6-305"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-507 / #1H6-301 云谷校区H6-303 / #2H6-303 云谷校区H6-303 / #3H6-305 云谷校区H6-305"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 1002",
+      "course_name": "计算机和程序设计基础A",
+      "course_department": "计算机科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "于开丞",
+            "王潇鸿"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "#1 云谷校区H6-305"
+              ]
+            },
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "#2 云谷校区H6-303",
+                "#3 云谷校区H6-305"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505 / #1 云谷校区H6-305 / #2 云谷校区H6-303 / #3 云谷校区H6-305"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 2001",
+      "course_name": "算法导论",
+      "course_department": "计算机科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "曾文锋"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 2002",
+      "course_name": "人工智能导论",
+      "course_department": "计算机科学与技术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "郑冶枫"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-306"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-306"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 2003",
+      "course_name": "计算机导论",
+      "course_department": "计算机科学与技术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王潇鸿"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-507"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-507"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 3000",
+      "course_name": "自然语言处理",
+      "course_department": "计算机科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张岳",
+            "王潇鸿"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-304"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 3001",
+      "course_name": "计算机视觉",
+      "course_department": "计算机科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "凌海滨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-304"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 3003",
+      "course_name": "具身智能大模型",
+      "course_department": "计算机科学与技术",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王东林"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/04/22",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 4800",
+      "course_name": "计算机科学与技术前沿",
+      "course_department": "计算机科学与技术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "吴泰霖",
+            "蓝振忠"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-201"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 4802",
+      "course_name": "计算机图形学",
+      "course_department": "计算机科学与技术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "黄相如"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-103"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-103"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 4803",
+      "course_name": "凸优化",
+      "course_department": "计算机科学与技术",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "肖方舟"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/04/21",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E10-306"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-306"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 4804",
+      "course_name": "多智能体系统",
+      "course_department": "计算机科学与技术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "林涛"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-105"
+        }
+      ]
+    },
+    {
+      "course_code": "CST 4807",
+      "course_name": "图像处理与分析",
+      "course_department": "计算机科学与技术",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨林"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205"
+        }
+      ]
+    },
+    {
+      "course_code": "ENG 1003",
+      "course_name": "大学学术英语表达 Ⅱ",
+      "course_department": "英语",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Travis,Gregory Todd"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "Travis,Gregory Todd"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "Travis,Gregory Todd"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [
+            "Travis,Gregory Todd"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        },
+        {
+          "class_id": "0005",
+          "teachers": [
+            "Travis,Gregory Todd"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        },
+        {
+          "class_id": "0006",
+          "teachers": [
+            "Travis,Gregory Todd"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        }
+      ]
+    },
+    {
+      "course_code": "ENG 1011",
+      "course_name": "跨文化交际： 全球语境下的文化话语",
+      "course_department": "英语",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "笪舒扬"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-107"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-107"
+        }
+      ]
+    },
+    {
+      "course_code": "ENG 1012",
+      "course_name": "理工类专业写作",
+      "course_department": "英语",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "俞韫烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-205"
+        }
+      ]
+    },
+    {
+      "course_code": "ENG 1014",
+      "course_name": "人工智能与学术写作",
+      "course_department": "英语",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        }
+      ]
+    },
+    {
+      "course_code": "ENG 1015",
+      "course_name": "探究写作",
+      "course_department": "英语",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        },
+        {
+          "class_id": "0005",
+          "teachers": [
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        }
+      ]
+    },
+    {
+      "course_code": "ENG 1016",
+      "course_name": "科技视野的人文探究",
+      "course_department": "英语",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "JIANSONG,LIANG"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-303"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-303"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "JIANSONG,LIANG"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-303"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-303"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "JIANSONG,LIANG"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-303"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-303"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 2001",
+      "course_name": "模拟电路",
+      "course_department": "电子科学与技术",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张启宬"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-301"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-105 / 云谷校区E10-301"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 2002",
+      "course_name": "通信原理与系统",
+      "course_department": "电子科学与技术",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "谢伟"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-117"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-117"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-117"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 2004",
+      "course_name": "数字信号处理",
+      "course_department": "电子科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "袁鑫"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-103"
+              ]
+            },
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-314"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-103 / 云谷校区E13-314"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 2005",
+      "course_name": "数据结构与算法设计 (C++)",
+      "course_department": "电子科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "刘沛东"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 3000",
+      "course_name": "机器学习",
+      "course_department": "电子科学与技术",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "陈安沛",
+            "温研东"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 3009",
+      "course_name": "电磁场与电磁波",
+      "course_department": "电子科学与技术",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "仇旻",
+            "田静逸"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-405"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-405 / 云谷校区E10-304"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 3017",
+      "course_name": "机器人建模与控制",
+      "course_department": "电子科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "赵世钰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "14:20",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-314"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205 / 云谷校区E13-314"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 3021",
+      "course_name": "光电子器件导论及制备技术",
+      "course_department": "电子科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "郑小睿",
+            "冀波涛",
+            "文燎勇"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-103"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "PI实验室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-103 / PI实验室"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 3022",
+      "course_name": "交叉学科前沿专题（电子信息工程）",
+      "course_department": "电子科学与技术",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "李兰"
+          ],
+          "time_periods": [],
+          "classroom": "时间地点待定"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 4805",
+      "course_name": "固体物理基础",
+      "course_department": "电子科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王贺明"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-109"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-109"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 4807",
+      "course_name": "生物医学电路与系统",
+      "course_department": "电子科学与技术",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "MOHAMAD SAWAN",
+            "杨杰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-301"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205 / 云谷校区E10-301"
+        }
+      ]
+    },
+    {
+      "course_code": "EST 4809",
+      "course_name": "混合信号集成电路",
+      "course_department": "电子科学与技术",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "梁泽西"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-405"
+              ]
+            },
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-301"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-405 / 云谷校区E10-301"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1001",
+      "course_name": "人类思维与学科史论：历史学",
+      "course_department": "人文",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "范丁梁"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/04/20",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-113"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-113"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1008",
+      "course_name": "《周易》经传导读",
+      "course_department": "人文",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "宋锡同"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1011",
+      "course_name": "哲学问题",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "盛晓明"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-103"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-103"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1014",
+      "course_name": "文学经典与电影阐释",
+      "course_department": "人文",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杜心源"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-204"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1020",
+      "course_name": "法国语言与文化",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张芳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-109"
+              ]
+            },
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "19:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-109"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-109"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1024",
+      "course_name": "写作与沟通",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "许志强"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-202"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-202"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "许志强"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-202"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-202"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "金立"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [
+            "金立"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-204"
+        },
+        {
+          "class_id": "0005",
+          "teachers": [
+            "白云"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        },
+        {
+          "class_id": "0006",
+          "teachers": [
+            "白云"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        },
+        {
+          "class_id": "0007",
+          "teachers": [
+            "白云"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1029",
+      "course_name": "科学文化导论（中）",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0002",
+          "teachers": [
+            "YANG,XIAO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        },
+        {
+          "class_id": "0001",
+          "teachers": [
+            "盛晓明"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1030",
+      "course_name": "科学文化导论（英）",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "YANG,XIAO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1032",
+      "course_name": "世界文明与文化遗产（中）",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "白云"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-117"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-117"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1033",
+      "course_name": "世界文明与文化遗产（英）",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "LAI,GUOLONG"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-117"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-117"
+        }
+      ]
+    },
+    {
+      "course_code": "HUM 1034",
+      "course_name": "AI哲学",
+      "course_department": "人文",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "YANG,XIAO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-119"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-119"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 1005",
+      "course_name": "微积分A（下）",
+      "course_department": "数学",
+      "credits": "5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张雅彬"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            },
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "张雅彬"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 1007",
+      "course_name": "微积分B（下）",
+      "course_department": "数学",
+      "credits": "5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "邹云志"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-507"
+              ]
+            },
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-507"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-507"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "邹云志"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-507"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-507"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-507"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 1009",
+      "course_name": "概率论与数理统计",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Czerniawska,Weronika Aniela"
+          ],
+          "time_periods": [],
+          "classroom": "时间地点待定"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "林白"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-306"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-306"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 1019",
+      "course_name": "代数与分析基础（下）",
+      "course_department": "数学",
+      "credits": "7",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "陈华一",
+            "Czerniawska,Weronika Aniela",
+            "DOLCE PAOLO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-210"
+              ]
+            },
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-210"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-210"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-210"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 1020",
+      "course_name": "线性代数B（下）",
+      "course_department": "数学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "林白"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "林白"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 E13-505"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 E13-505"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 1021",
+      "course_name": "线性代数A（下）",
+      "course_department": "数学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Czerniawska,Weronika Aniela"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-509"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-509"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "Czerniawska,Weronika Aniela"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-509"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-509"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 2000",
+      "course_name": "几何与拓扑",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "古星"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-304"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 2004",
+      "course_name": "抽象代数（下）",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "魏传豪"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-111"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-111"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 2006",
+      "course_name": "复变函数",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "冀诸超"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 3001",
+      "course_name": "交叉学科前沿专题（数学与应用数学）",
+      "course_department": "数学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "傅鑫"
+          ],
+          "time_periods": [],
+          "classroom": "时间地点待定"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 3004",
+      "course_name": "应用数学专题选讲",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "陈华一"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/04/19",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            },
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/04/20",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-207"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-207"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4810",
+      "course_name": "微分几何与微分流形",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "朱锦天"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-111"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-111"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4811",
+      "course_name": "解析与概率数论",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "吴杰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/04/26",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "9~16周",
+              "rooms": [
+                "云谷校区E13-211"
+              ]
+            },
+            {
+              "start_date": "2027/04/27",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "9~16周",
+              "rooms": [
+                "云谷校区E13-211"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-211"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4813",
+      "course_name": "数值分析",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "周珍楠"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-209"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4814",
+      "course_name": "椭圆曲线",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "DOLCE PAOLO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4816",
+      "course_name": "多复变函数",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "袁原"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-211"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-211"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4817",
+      "course_name": "表示论",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "EMMANUEL ANTOINE ARA LECOUTURIER"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-206"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-206"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4819",
+      "course_name": "随机过程",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "高一帆"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-210"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-210"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4820",
+      "course_name": "数值模拟方法",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "朱海"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-112"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-112"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4822",
+      "course_name": "回归与广义线性模型",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "佘轶原"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-210"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-210"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4823",
+      "course_name": "层与上同调",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "关力凡"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-209"
+        }
+      ]
+    },
+    {
+      "course_code": "MATH 4827",
+      "course_name": "类域论",
+      "course_department": "数学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "IVAN FESENKO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-209"
+        }
+      ]
+    },
+    {
+      "course_code": "MED 2001",
+      "course_name": "医学导论",
+      "course_department": "临床医学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Zhang,Ming Xiaoming",
+            "董晨",
+            "刘强",
+            "张方捷",
+            "李大鹏",
+            "郑钜圣"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-115"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-115"
+        }
+      ]
+    },
+    {
+      "course_code": "MED 2004",
+      "course_name": "医学交叉学科前沿",
+      "course_department": "临床医学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "Y ANG SHEN",
+            "Zhang,Ming Xiaoming",
+            "刘强"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-204"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 2000",
+      "course_name": "材料科学基础",
+      "course_department": "材料科学与工程",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "朱一舟"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-204"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-204"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 3007",
+      "course_name": "材料的力学性能",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "薛时磊"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-202"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-202"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 3028",
+      "course_name": "高分子物理化学",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "付海林"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-113"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-113"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 4800",
+      "course_name": "材料近代研究方法",
+      "course_department": "材料科学与工程",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨尧",
+            "冯赵骞琦"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-304"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 4802",
+      "course_name": "生物偶联技术",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "程建军"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 4803",
+      "course_name": "生物医学工程中的高分子生物材料原理和应用",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "杨健"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-304"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 4805",
+      "course_name": "有机功能材料",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "金泽鑫"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 4814",
+      "course_name": "生物传感系统",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "林海松"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-205"
+        }
+      ]
+    },
+    {
+      "course_code": "MSE 4815",
+      "course_name": "材料动力学",
+      "course_department": "材料科学与工程",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "李秋洋"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-113"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-113"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1004",
+      "course_name": "体育-篮球（初级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区J2篮球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区J2篮球场"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "白刚"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区J2篮球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区J2篮球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1005",
+      "course_name": "体育-篮球（中级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区J2篮球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区J2篮球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1006",
+      "course_name": "体育-极限飞盘",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区足球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区足球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1007",
+      "course_name": "体育-足球（初级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区足球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区足球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1008",
+      "course_name": "体育-足球（中级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区足球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区足球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1009",
+      "course_name": "体育-健美操",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-102舞蹈室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-102舞蹈室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1010",
+      "course_name": "体育-体育舞蹈（伦巴舞）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-102舞蹈室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-102舞蹈室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1012",
+      "course_name": "体育-瑜伽",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-104瑜伽室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-104瑜伽室"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-104瑜伽室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-104瑜伽室"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-104瑜伽室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-104瑜伽室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1013",
+      "course_name": "体育-形体",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-102舞蹈室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-102舞蹈室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1015",
+      "course_name": "体育-太极拳与体适能",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "白刚"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区田径场",
+                "云谷校区体育场104健身教室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区田径场 / 云谷校区体育场104健身教室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1018",
+      "course_name": "体育-器械健身基础",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区体育场104健身教室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区体育场104健身教室"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "弓烨弘"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区体育场104健身教室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区体育场104健身教室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1019",
+      "course_name": "体育-流行舞",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张烨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-102舞蹈室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-102舞蹈室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1021",
+      "course_name": "体育-乒乓球（中级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "白刚"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 J1-109乒乓球室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 J1-109乒乓球室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1022",
+      "course_name": "体育-网球（中级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "白刚"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区网球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区网球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1023",
+      "course_name": "体育-三路长拳与体适能",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "白刚"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区田径场",
+                "云谷校区体育场104健身教室"
+              ]
+            }
+          ],
+          "classroom": "云谷校区田径场 / 云谷校区体育场104健身教室"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1026",
+      "course_name": "体育-游泳（中级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "宋延安"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 游泳池"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 游泳池"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "宋延安"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 游泳池"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 游泳池"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "宋延安"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 游泳池"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 游泳池"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1027",
+      "course_name": "体育-游泳（初级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "宋延安"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 游泳池"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 游泳池"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "宋延安"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 游泳池"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 游泳池"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "宋延安"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 游泳池"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 游泳池"
+        }
+      ]
+    },
+    {
+      "course_code": "PHE 1028",
+      "course_name": "体育-排球（中级）",
+      "course_department": "体育",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "白刚"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区排球场"
+              ]
+            }
+          ],
+          "classroom": "云谷校区排球场"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1002",
+      "course_name": "物理学实验 Ⅰ",
+      "course_department": "物理学",
+      "credits": "1.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王璟"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-211"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-211"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "王芳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-213"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-213"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1004",
+      "course_name": "物理学实验 Ⅱ",
+      "course_department": "物理学",
+      "credits": "1.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-201"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "MORAES,ARTHUR"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-201"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-203"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-201"
+        },
+        {
+          "class_id": "0005",
+          "teachers": [
+            "MORAES,ARTHUR"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-203"
+        },
+        {
+          "class_id": "0006",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-203"
+        },
+        {
+          "class_id": "0007",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-201"
+        },
+        {
+          "class_id": "0008",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-203"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1005",
+      "course_name": "普通物理 Ⅱ",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "林效"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-205"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-205"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1006",
+      "course_name": "大学物理A（上）",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "王璟",
+            "王芳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            },
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-209"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1007",
+      "course_name": "大学物理B（上）",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "周晓青"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-305"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-205"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-305 / 云谷校区H6-205"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "周晓青"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-305"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区H6-217"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-305 / 云谷校区H6-217"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1008",
+      "course_name": "大学物理B（下）",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "MORAES,ARTHUR"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-509"
+              ]
+            },
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "#1 云谷校区H6-205",
+                "#2 云谷校区H6-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-509 / #1 云谷校区H6-205 / #2 云谷校区H6-201"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "MORAES,ARTHUR"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-509"
+              ]
+            },
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "#1 云谷校区H6-205",
+                "#2 云谷校区H6-201"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-509 / #1 云谷校区H6-205 / #2 云谷校区H6-201"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 1009",
+      "course_name": "大学物理A（下）",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "何斌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-208"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-208"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-208"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "王璟"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-209"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-209"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "周晓青"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-105"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-105"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 2003",
+      "course_name": "数学物理方法",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张健豪"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-206"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-206"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-206"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 2004",
+      "course_name": "电动力学",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "SAVVIDIS PAVLOS"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "11:25",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-306"
+              ]
+            },
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "16:10",
+              "end_time": "17:45",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-306"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-306"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 3019",
+      "course_name": "近代物理实验",
+      "course_department": "物理学",
+      "credits": "5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "郑昌喜"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/03/15",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "17:45",
+              "weeks": "1~3周",
+              "rooms": [
+                "云谷校区H6-216"
+              ]
+            },
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/03/17",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "12:15",
+              "weeks": "1~3周",
+              "rooms": [
+                "云谷校区H6-216"
+              ]
+            },
+            {
+              "start_date": "2027/03/22",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "17:45",
+              "weeks": "4~16周",
+              "rooms": [
+                "大仪平台&H6实验室",
+                "云谷校区E10-312"
+              ]
+            },
+            {
+              "start_date": "2027/03/24",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "08:00",
+              "end_time": "12:15",
+              "weeks": "4~16周",
+              "rooms": [
+                "大仪平台&H6实验室",
+                "云谷校区E10-312"
+              ]
+            }
+          ],
+          "classroom": "云谷校区H6-216 / 大仪平台&H6实验室 / 云谷校区E10-312"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 3020",
+      "course_name": "交叉学科前沿专题（物理学）",
+      "course_department": "物理学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "林效"
+          ],
+          "time_periods": [],
+          "classroom": "时间地点待定"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 3022",
+      "course_name": "基础光学",
+      "course_department": "物理学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "施勇"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-128"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-128"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4801",
+      "course_name": "计算物理 A",
+      "course_department": "物理学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "严正"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-304"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4803",
+      "course_name": "高等电动力学",
+      "course_department": "物理学",
+      "credits": "4",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "鲍芳琳"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-405"
+              ]
+            },
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "08:00",
+              "end_time": "09:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-405"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-405"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4808",
+      "course_name": "介观物理",
+      "course_department": "物理学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "孔令元"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-211"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-211"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4809",
+      "course_name": "广义相对论",
+      "course_department": "物理学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "刘洪光"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-315"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-315"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4810",
+      "course_name": "计算物理B",
+      "course_department": "物理学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "TORRES SERGIO ANDRES GALINDO",
+            "李凌"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-314"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-314"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4812",
+      "course_name": "天体物理学导论",
+      "course_department": "物理学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "SHUDE MAO"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "10:40",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E10-211"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-211"
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 4816",
+      "course_name": "论文写作与观测申请训练",
+      "course_department": "物理学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "臧伟呈"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/04/22",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E10-320"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E10-320"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1000",
+      "course_name": "中国近现代史纲要",
+      "course_department": "政治",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-130"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-130"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-130"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-130"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-130"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-130"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-130"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-130"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1002",
+      "course_name": "形势与政策 Ⅱ",
+      "course_department": "政治",
+      "credits": "0.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/24",
+              "end_date": "2027/06/07",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "13~15周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/24",
+              "end_date": "2027/06/07",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "13~15周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/12",
+              "end_date": "2027/05/26",
+              "weekday": "星期三",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "11~13周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/12",
+              "end_date": "2027/05/26",
+              "weekday": "星期三",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "11~13周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1004",
+      "course_name": "形势与政策 Ⅳ",
+      "course_department": "政治",
+      "credits": "0.5",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/24",
+              "end_date": "2027/06/07",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "13~15周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/24",
+              "end_date": "2027/06/07",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "13~15周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        },
+        {
+          "class_id": "0003",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/12",
+              "end_date": "2027/05/26",
+              "weekday": "星期三",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "11~13周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        },
+        {
+          "class_id": "0004",
+          "teachers": [],
+          "time_periods": [
+            {
+              "start_date": "2027/05/12",
+              "end_date": "2027/05/26",
+              "weekday": "星期三",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "11~13周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1005",
+      "course_name": "改革开放史",
+      "course_department": "政治",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "戴文标"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/04/12",
+              "end_date": "2027/05/17",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "7~12周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "戴文标"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/04/05",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~6周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1007",
+      "course_name": "国家安全教育",
+      "course_department": "政治",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "潘雨",
+            "张静",
+            "廖亦宏",
+            "仇建"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/04/05",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~6周",
+              "rooms": [
+                "云谷校区E13-129"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-129"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "潘雨",
+            "张静",
+            "廖亦宏",
+            "仇建"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/04/12",
+              "end_date": "2027/05/17",
+              "weekday": "星期一",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "7~12周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1011",
+      "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "course_department": "政治",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "廖亦宏",
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-306"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-306"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "廖亦宏",
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-306"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-306"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1012",
+      "course_name": "马克思主义基本原理",
+      "course_department": "政治",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张静"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "08:00",
+              "end_time": "10:35",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-304"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "张静"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/05",
+              "end_date": "2027/06/18",
+              "weekday": "星期五",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区 教学中心E13-304"
+              ]
+            }
+          ],
+          "classroom": "云谷校区 教学中心E13-304"
+        }
+      ]
+    },
+    {
+      "course_code": "POL 1013",
+      "course_name": "习近平新时代中国特色社会主义思想概论",
+      "course_department": "政治",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "廖亦宏",
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-309"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-309"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "廖亦宏",
+            "潘雨"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-309"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-309"
+        }
+      ]
+    },
+    {
+      "course_code": "SCI 1002",
+      "course_name": "AI+科学",
+      "course_department": "科学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "吴泰霖"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/04/22",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-109"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-109"
+        }
+      ]
+    },
+    {
+      "course_code": "SCI 1003",
+      "course_name": "人工智能大模型导论",
+      "course_department": "科学",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张驰"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-103"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-103"
+        }
+      ]
+    },
+    {
+      "course_code": "SCI 1006",
+      "course_name": "人工智能学术应用基础",
+      "course_department": "科学",
+      "credits": "1",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张岳",
+            "仇建",
+            "俞韫烨",
+            "王璟",
+            "邹云志",
+            "笪舒扬",
+            "张雅彬",
+            "王潇鸿",
+            "林白",
+            "何斌",
+            "LAI,GUOLONG",
+            "王燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/04/21",
+              "weekday": "星期三",
+              "start_time": "09:50",
+              "end_time": "12:15",
+              "weeks": "1~8周",
+              "rooms": [
+                "云谷校区E13-109"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-109"
+        }
+      ]
+    },
+    {
+      "course_code": "SCI 1010",
+      "course_name": "科幻电影的科学",
+      "course_department": "科学",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "MORAES,ARTHUR"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/03",
+              "end_date": "2027/06/16",
+              "weekday": "星期三",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-119"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-119"
+        }
+      ]
+    },
+    {
+      "course_code": "SOC 1011",
+      "course_name": "经济政策与实践",
+      "course_department": "社科",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "戴文标"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-130"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-130"
+        }
+      ]
+    },
+    {
+      "course_code": "SOC 1016",
+      "course_name": "不可不知的心理学",
+      "course_department": "社科",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "张静"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/01",
+              "end_date": "2027/06/14",
+              "weekday": "星期一",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-131"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-131"
+        }
+      ]
+    },
+    {
+      "course_code": "SOC 1017",
+      "course_name": "社会学与当代社会生活",
+      "course_department": "社科",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "赵晔琴"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-203"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-203"
+        }
+      ]
+    },
+    {
+      "course_code": "SOC 1019",
+      "course_name": "全球化和中国发展（中）",
+      "course_department": "社科",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "戴文标"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "13:30",
+              "end_time": "15:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-119"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-119"
+        },
+        {
+          "class_id": "0002",
+          "teachers": [
+            "戴文标"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-119"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-119"
+        }
+      ]
+    },
+    {
+      "course_code": "SOC 1020",
+      "course_name": "经典案例中的法理",
+      "course_department": "社科",
+      "credits": "2",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "陈肇新"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/04",
+              "end_date": "2027/06/17",
+              "weekday": "星期四",
+              "start_time": "18:30",
+              "end_time": "20:05",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-113"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-113"
+        }
+      ]
+    },
+    {
+      "course_code": "SOC 1021",
+      "course_name": "全球化和中国发展（英）",
+      "course_department": "社科",
+      "credits": "3",
+      "classes": [
+        {
+          "class_id": "0001",
+          "teachers": [
+            "高京燕"
+          ],
+          "time_periods": [
+            {
+              "start_date": "2027/03/02",
+              "end_date": "2027/06/15",
+              "weekday": "星期二",
+              "start_time": "18:30",
+              "end_time": "20:55",
+              "weeks": "1~16周",
+              "rooms": [
+                "云谷校区E13-117"
+              ]
+            }
+          ],
+          "classroom": "云谷校区E13-117"
+        }
+      ]
+    }
+  ]
+}
